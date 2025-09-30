@@ -1,0 +1,16 @@
+device_id,facility_id,temperature_celsius,humidity_percent,battery_level,recorded_at,alert_triggered,alert_type
+TEMP001,F001,4.2,65,85,2024-01-15 08:00:00,false,
+TEMP002,F002,3.8,70,90,2024-01-15 08:00:00,false,
+TEMP003,F003,4.5,68,88,2024-01-15 08:00:00,false,
+TEMP001,F001,4.1,66,84,2024-01-15 08:15:00,false,
+TEMP002,F002,3.9,71,89,2024-01-15 08:15:00,false,
+TEMP003,F003,4.3,69,87,2024-01-15 08:15:00,false,
+TEMP001,F001,9.2,65,83,2024-01-15 08:30:00,true,high_temperature
+TEMP002,F002,3.7,72,88,2024-01-15 08:30:00,false,
+TEMP003,F003,4.4,70,86,2024-01-15 08:30:00,false,
+TEMP001,F001,8.8,66,82,2024-01-15 08:45:00,true,high_temperature
+TEMP002,F002,3.6,73,87,2024-01-15 08:45:00,false,
+TEMP003,F003,4.2,71,85,2024-01-15 08:45:00,false,
+TEMP004,F004,1.8,60,95,2024-01-15 09:00:00,true,low_temperature
+TEMP005,F005,4.0,68,92,2024-01-15 09:00:00,false,
+TEMP001,F001,7.5,67,81,2024-01-15 09:00:00,true,high_temperature

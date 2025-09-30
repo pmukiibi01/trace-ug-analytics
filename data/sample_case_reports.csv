@@ -1,0 +1,11 @@
+case_id,facility_id,district,disease_code,case_status,age_group,gender,date_onset,date_reported,lab_confirmed,outcome
+CASE001,F001,Kampala,CHOLERA,suspected,25-34,M,2024-01-10,2024-01-12,false,
+CASE002,F002,Jinja,MALARIA,confirmed,15-24,F,2024-01-11,2024-01-12,true,recovered
+CASE003,F003,Mbarara,TB,confirmed,35-44,M,2024-01-08,2024-01-12,true,ongoing
+CASE004,F001,Kampala,CHOLERA,confirmed,45-54,F,2024-01-13,2024-01-14,true,recovered
+CASE005,F004,Gulu,MENINGITIS,suspected,5-14,M,2024-01-12,2024-01-14,false,
+CASE006,F002,Jinja,MALARIA,probable,25-34,F,2024-01-11,2024-01-13,false,recovered
+CASE007,F003,Mbarara,TB,confirmed,55-64,M,2024-01-09,2024-01-13,true,death
+CASE008,F001,Kampala,CHOLERA,suspected,15-24,M,2024-01-14,2024-01-15,false,
+CASE009,F005,Entebbe,MALARIA,confirmed,35-44,F,2024-01-13,2024-01-15,true,recovered
+CASE010,F002,Jinja,MENINGITIS,confirmed,0-4,F,2024-01-12,2024-01-15,true,recovered

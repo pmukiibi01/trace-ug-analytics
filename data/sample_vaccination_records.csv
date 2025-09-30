@@ -1,0 +1,11 @@
+record_id,facility_id,district,vaccine_code,vaccine_name,dose_number,age_group,gender,vaccination_date,batch_number,expiry_date
+VAC001,F001,Kampala,BCG,Bacillus Calmette-Guérin,1,0-11,M,2024-01-15,BCG2024001,2025-01-15
+VAC002,F002,Jinja,OPV,Oral Polio Vaccine,1,0-11,F,2024-01-15,OPV2024001,2025-01-15
+VAC003,F003,Mbarara,DPT,Diphtheria Pertussis Tetanus,1,0-11,M,2024-01-15,DPT2024001,2025-01-15
+VAC004,F001,Kampala,MEASLES,Measles Vaccine,1,12-23,F,2024-01-15,MES2024001,2025-01-15
+VAC005,F004,Gulu,BCG,Bacillus Calmette-Guérin,1,0-11,M,2024-01-16,BCG2024002,2025-01-16
+VAC006,F002,Jinja,OPV,Oral Polio Vaccine,2,0-11,F,2024-01-16,OPV2024002,2025-01-16
+VAC007,F003,Mbarara,DPT,Diphtheria Pertussis Tetanus,2,0-11,M,2024-01-16,DPT2024002,2025-01-16
+VAC008,F001,Kampala,MEASLES,Measles Vaccine,1,12-23,M,2024-01-16,MES2024002,2025-01-16
+VAC009,F005,Entebbe,BCG,Bacillus Calmette-Guérin,1,0-11,F,2024-01-17,BCG2024003,2025-01-17
+VAC010,F002,Jinja,OPV,Oral Polio Vaccine,3,0-11,M,2024-01-17,OPV2024003,2025-01-17

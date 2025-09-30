@@ -1,0 +1,11 @@
+facility_id,commodity_code,commodity_name,current_stock,minimum_stock,maximum_stock,unit_of_measure,expiry_date,batch_number
+F001,MED001,Paracetamol,100,50,200,tablets,2025-01-15,BATCH001
+F002,MED002,Amoxicillin,75,25,150,capsules,2024-12-15,BATCH002
+F003,MED003,Artemether-Lumefantrine,200,100,500,tablets,2025-03-15,BATCH003
+F001,MED004,Ibuprofen,50,30,100,tablets,2025-02-15,BATCH004
+F004,MED005,Ceftriaxone,25,10,50,vials,2024-11-15,BATCH005
+F002,MED001,Paracetamol,30,50,200,tablets,2025-01-15,BATCH006
+F003,MED006,Chloroquine,150,75,300,tablets,2025-04-15,BATCH007
+F001,MED007,Metronidazole,80,40,150,tablets,2025-02-28,BATCH008
+F005,MED008,Folic Acid,120,60,250,tablets,2025-05-15,BATCH009
+F002,MED002,Amoxicillin,15,25,150,capsules,2024-12-15,BATCH010
